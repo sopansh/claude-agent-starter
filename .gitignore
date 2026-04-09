@@ -1,0 +1,62 @@
+# ── Claude Code local files ──────────────────────────────────────────────────
+# Personal config, API keys, local MCP server config — never commit
+.claude/settings.local.json
+
+# Runtime audit log — generated per-session, not source
+.claude/session-changes.log
+
+# Per-user hook rules created by hookify or manually
+.claude/*.local.md
+.claude/*.local.json
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ── OS artifacts ──────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# ── Editor artifacts ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Build artifacts ───────────────────────────────────────────────────────────
+dist/
+build/
+out/
+*.log
